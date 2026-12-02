@@ -98,7 +98,8 @@ GPA <- function(Xk, G.target=NULL, iter=500, eps=0.001)
   #initialisation
   
   #centred, dilation will occur in sk
-  Xk.scale <- sapply (Xk, scale, center = TRUE, scale = FALSE, simplify=F) 
+  #configuration scaling Gower & Dijksterhuis Page 15,16
+  Xk.scale <- sapply (Xk, scale, center = TRUE, scale = TRUE, simplify=F) 
     Xk.F <- sapply (1:K, function(k, Xk) as.matrix (Xk[[k]]), Xk=Xk.scale, simplify=F)
   Qk <- sapply(1:K, function(k, p) return(diag(p)), p=p, simplify = F)
   sk <- rep(1, K)
