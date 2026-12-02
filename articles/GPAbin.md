@@ -318,11 +318,11 @@ missbp$eval.tab
 
 |      | Evaluation measures |
 |:-----|--------------------:|
-| 1-PS |              0.7886 |
-| SP   |              0.8567 |
-| RPR  |              0.4902 |
-| AMB  |              0.2240 |
-| RMSB |              0.3015 |
+| 1-PS |              0.7752 |
+| SP   |              0.8604 |
+| RPR  |              0.5006 |
+| AMB  |              0.3707 |
+| RMSB |              0.5036 |
 
 The table contains five measures:
 

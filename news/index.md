@@ -2,6 +2,8 @@
 
 ## GPAbin 1.2.0
 
+CRAN release: 2026-11-16
+
 - `ggplot2` and base plotting available, with default `ggplot2`.
 
 - New function names:
